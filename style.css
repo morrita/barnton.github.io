@@ -16,6 +16,12 @@
     --background-color: hsl(40, 96%, 91%);
 }
 
+body {
+    height: 100vh;
+    background-color: hsl(40, 96%, 91%);  
+    padding: 0 12%;
+}  
+
 /* update the menu styles */
 .menu {
     list-style: none;
@@ -29,7 +35,6 @@
 
 .menu li a {
     display: block;
-  /*  color: black; */
     color: var( --text-color);
     text-decoration: none;
     transition: 0.3s;
@@ -66,11 +71,9 @@
 /* home page styles */
 .navbar {
     background-color: hsl(40, 96%, 91%);
-   /* color: #a46534; */
     color: var( --text-color);
     justify-content: flex-end;
     align-items: center;
-  /*  justify-content: space-between; */
 } 
 
 header {
@@ -85,30 +88,23 @@ a {
 }
 
 /* Design */
-
 .logo {
     font-weight: bold;
     font-size: 25px;
-   /* color: #a46534; */
     color: var( --text-color);
 }
 
 /* Media Queries */
-
 .logo-map {
     display: none;
 } 
-
 
 .logo-map {
     font-weight: bold;
     font-size: 25px;
-   /* color: #a46534; */
     color: var( --text-color);
     display: none;
 } 
-
-
 
 /* image class */
 .home {
@@ -116,31 +112,27 @@ a {
     align-items: center;
     text-align: center;
     flex-direction: column;
-    margin: 20px 0; 
+    margin: 20px 0;
+}
 
+/* .home h2 */
+.home h2 {
+    font-size: 24px;
+    color: var(--text-color);
+    padding: 20px; 
 }
 
 .home h4 {
     font-family: "Monsieur La Doulaise", sans-serif;
     font-size: 72px ;
     color: var(--text-color);
-}
-
-/* .home h1 */
-/*
-.home h1 {
-    font-size: 72px ;
-    color: var(--text-color);
-    line-height: 72px;
-}
-*/
+}  
 
 /* .home h2 */
-.home h2 {
-    font-size: 32px;
-    /*color: #af6d3f;*/
+.home-text {
+    font-size: 24px;
     color: var(--text-color);
-    padding: 20px;
+    padding: 20px; 
 }
 
 /* map class */
@@ -148,35 +140,27 @@ a {
     display: flex;
     align-items: center;
     text-align: center;
-   /* flex-direction: column; */
     flex-direction: top;   
- /*  margin: 20px 0; */
 }
 
 /* images class */
 .images {
-    margin-top: 50px;
+    align-items: center; 
     display: flex;
-    align-items: center;
+    width: 100%; 
+    flex-wrap: wrap; 
     justify-content: center;
-   /* gap: 20px; */
-    gap: 5px; 
-    /* border-radius: 6px; */
 }
 
 .images img {
-    width: 20%; 
-    height: 350px;
-    object-fit: cover;
-    border-radius: 20px;
-    transition: 0.5s;
+    width: 300px;
+    padding: 5px; 
 }
 
 .images img:hover {
-   /*  width: 20%; */
-    width: 30%; 
     cursor: pointer;
-    filter: contrast(1.1);
+    opacity: 0.5;
+    transition: 0.5s;
 }
 
 /* places class */
@@ -185,7 +169,6 @@ a {
     align-items: left;
     text-align: left;
     flex-direction: column;
-  /*  margin: 20px 0; */
     margin: 40px 0;
     
 }
@@ -198,7 +181,6 @@ a {
   'opsz' 24
 }
 
-
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -210,27 +192,24 @@ a {
     }
 } 
 
+/*
 
-body {
-    height: 100vh;
-    background-color: hsl(40, 96%, 91%);  
-    padding: 0 12%;
+@media only screen and (max-width: 1999px) {
+.home h4 {
+    font-family: "Monsieur La Doulaise", sans-serif;
+    font-size: 72px ;
+    color: var(--text-color);
+}  
 }
 
-@media only screen and (max-width: 1250px) {
-.logo-map {
-    padding: 20px;
-    display: block;
 
-    background-color: rgb(25, 0, 255);
-}
-.menu {
-    display: none;    
-}
+@media only screen and (max-width: 1540px) {
+.home h4 {
+    font-family: "Monsieur La Doulaise", sans-serif;
+    font-size: 72px ;
+    color: var(--text-color);
+} 
 
-}
-
-@media only screen and (max-width: 450px) {
 .logo-map {
     padding: 20px;
     display: block;
@@ -239,18 +218,43 @@ body {
 
 .menu {
     display: none;    
+} 
 }
 
+
+@media only screen and (max-width: 1250px) {
 .home h4 {
     font-family: "Monsieur La Doulaise", sans-serif;
-    font-size: 50px ;
+    font-size: 72px ;
     color: var(--text-color);
+} 
+
+.images {
+    display: none;
+} 
+
+.home-text {
+    display: none;
+}
 }
 
-.home h2 {
-    font-size: 24px;
+
+@media only screen and (max-width: 600px) {
+.home h4 {
+    font-family: "Monsieur La Doulaise", sans-serif;
+    font-size: 72px ;
     color: var(--text-color);
-    padding: 20px;
+} 
+
+.images {
+    display: none;
+} 
+
+.home-text {
+    display: none;
 }
 
+.map {
+    display: none;
 }
+}  */
