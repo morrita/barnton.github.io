@@ -238,23 +238,22 @@ a {
 }
 }
 
+*/
+
 
 @media only screen and (max-width: 600px) {
-.home h4 {
-    font-family: "Monsieur La Doulaise", sans-serif;
-    font-size: 72px ;
-    color: var(--text-color);
+
+  
+/*  */
+.logo-map {
+    padding: 20px;
+    display: block;
+    background-color: hsl(40, 96%, 91%);  
 } 
 
-.images {
-    display: none;
+/* class="navbar" */
+.menu {
+    display: none;    
+}
+
 } 
-
-.home-text {
-    display: none;
-}
-
-.map {
-    display: none;
-}
-}  */
