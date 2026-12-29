@@ -255,4 +255,9 @@ a {
     display: none;    
 }
 
+/* class="navbar" */
+.map {
+    display: none;    
+}
+
 } 
